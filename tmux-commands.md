@@ -9,7 +9,7 @@
 ## 1. Sessions (run in your shell)
 
 | Command | Purpose |
-|---|---|
+|---|---| 
 | `tmux` | Start a new unnamed session |
 | `tmux new -s <name>` | Start a named session |
 | `tmux new -A -s <name>` | Attach if it exists, otherwise create it |
