@@ -8,7 +8,7 @@
 
 ## 1. Sessions (run in your shell)
 
-| Command | Purpose |
+| Command | Purpose | 
 |---|---| 
 | `tmux` | Start a new unnamed session |
 | `tmux new -s <name>` | Start a named session |
