@@ -8,7 +8,7 @@ Agentic AI usually uses Gen AI as its "brain", then adds planning, tools, memory
 
 ---
 
-## Simple analogy
+## Simple analogy 
 - **Gen AI** = a talented writer. You ask for something, and it hands you a draft.
 - **Agentic AI** = a project manager. You give it a goal, and it gets people (tools) to do the steps and reports back when finished.
 
