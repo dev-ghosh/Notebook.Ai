@@ -11,7 +11,7 @@
 - Free, runs on Linux, macOS and WSL, and is configured with `~/.tmux.conf`.
 
 ## 2. Core concepts (hierarchy)
-
+ 
 | Level | What it is | Analogy |
 |---|---|---|
 | **Server** | Background process that owns everything | The app's engine |
