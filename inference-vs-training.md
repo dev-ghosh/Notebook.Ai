@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Side-by-side comparison
+## 1. Side-by-side comparison 
 
 | Dimension | Training | Inference |
 |---|---|---|
