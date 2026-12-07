@@ -9,7 +9,7 @@ The idea comes from psychologist Daniel Kahneman's book *Thinking, Fast and Slow
 ---
 
 ## The human version first
-| | System 1 | System 2 |
+| | System 1 | System 2 | 
 |---|---|---|
 | Speed | Instant | Slow |
 | Effort | Almost none | Needs focus |
